@@ -1,5 +1,5 @@
 {
-  "savedAt": "2026-11-28T08:09:55.795Z",
+  "savedAt": "2026-11-28T08:10:59.151Z",
   "groups": [
     {
       "id": "ff180aa2-134f-4df1-af1e-9bbaec9e69b3",
@@ -22,8 +22,8 @@
     "ambiguity1": "Safe Exchange Zones (Campus Police): Requiring users to select an indoor campus zone (like the library lobby) before chatting is unclear for large items (such as couches or mini-fridges) that cannot be carried inside, and it forces a meetup location before buyers can even ask basic questions about the item.",
     "ambiguity2": ".edu Email Restriction (Student Union President): It is unclear whether \"valid .edu email\" restricts sign-ups strictly to this university's domain or allows any university, and whether graduated alumni, faculty, or staff with active .edu addresses are permitted to use the app.",
     "conflictSolution": "Conflict: The Student Union President wants a 2% transaction fee on sales to fund clubs, while the University Legal Team forbids the app from processing payments (requiring students to pay off-app via cash or Venmo), making it impossible to track sales or collect the fee.\nResolution: Drop the 2% transaction fee and instead fund clubs through local business sponsorships/ads on the app or optional $1 \"featured listing\" boosts paid directly through an existing Student Union donation portal",
-    "nfr1": "",
-    "nfr2": "",
-    "nfr3": ""
+    "nfr1": "Security & Access Control: Restrict account registration exclusively to verified .edu email addresses to prevent off-campus access, and require users to select a designated Safe Exchange Zone before enabling chat",
+    "nfr2": "Compliance (Legal & Financial): The system must not process, store, or transmit any payment or banking information, ensuring all peer-to-peer transactions occur strictly off-app via cash or Venmo.",
+    "nfr3": "Usability & Performance: Streamline listing creation by supporting mobile camera barcode scanning to auto-fill textbook ISBN and title details within 3 seconds, and deliver real-time bid updates for live auctions."
   }
 }
