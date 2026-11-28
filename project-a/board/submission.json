@@ -1,5 +1,5 @@
 {
-  "savedAt": "2026-11-28T08:26:42.043Z",
+  "savedAt": "2026-11-28T08:27:35.183Z",
   "groups": [
     {
       "id": "ff180aa2-134f-4df1-af1e-9bbaec9e69b3",
@@ -47,6 +47,16 @@
       "type": "User Story",
       "priority": "High",
       "owner": "Student"
+    },
+    {
+      "id": "b058ada6-090d-4644-99c9-aaf03dd529b8",
+      "title": "As an Administrator/Staff, I want to manually override a prerequisite block for a student,",
+      "description": "Acceptance Criteria:\n- Pass/Fail 1: An authorized advisor can search for a student by ID, select a restricted course, and grant a prerequisite override.\n- Pass/Fail 2: Once saved, the student can immediately add that specific course to their schedule without triggering the prerequisite block.\n- Pass/Fail 3: Non-advisor accounts (such as Students) cannot access or view the override control panel.",
+      "groupId": "cf3d7b94-2d2a-4e30-9372-26090b35ca0f",
+      "status": "todo",
+      "type": "User Story",
+      "priority": "High",
+      "owner": "Administrator"
     }
   ],
   "analysis": {
