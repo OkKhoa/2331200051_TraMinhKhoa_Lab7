@@ -1,5 +1,5 @@
 {
-  "savedAt": "2026-11-28T08:04:38.157Z",
+  "savedAt": "2026-11-28T08:08:36.964Z",
   "groups": [
     {
       "id": "ff180aa2-134f-4df1-af1e-9bbaec9e69b3",
@@ -20,7 +20,7 @@
   "tickets": [],
   "analysis": {
     "ambiguity1": "Safe Exchange Zones (Campus Police): Requiring users to select an indoor campus zone (like the library lobby) before chatting is unclear for large items (such as couches or mini-fridges) that cannot be carried inside, and it forces a meetup location before buyers can even ask basic questions about the item.",
-    "ambiguity2": "",
+    "ambiguity2": ".edu Email Restriction (Student Union President): It is unclear whether \"valid .edu email\" restricts sign-ups strictly to this university's domain or allows any university, and whether graduated alumni, faculty, or staff with active .edu addresses are permitted to use the app.",
     "conflictSolution": "Conflict: The Registrar wants the system to block students from adding full classes using live database data, while the Head of Advising wants students to plan 4 years ahead—when future class availability and seat counts do not exist yet.\nResolution: Separate the system into two modes: enforce live seat-availability blocking only for the current/upcoming registration term, while allowing unrestricted Long-Term Planning Mode (using historical term offerings) for future semesters, automatically validating seats once registration opens for each term.",
     "nfr1": "Security & Auditability: Strictly enforce access controls so no student can view another student's schedule, and automatically log every manual prerequisite override made by an advisor for audit purposes.",
     "nfr2": "Performance & Data Synchronization: Synchronize with the Registrar's live course database in real time (under 2 seconds) to validate open class seats and prerequisite eligibility without lag during peak registration.",
