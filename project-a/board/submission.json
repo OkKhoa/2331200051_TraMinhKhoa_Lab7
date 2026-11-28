@@ -1,5 +1,5 @@
 {
-  "savedAt": "2026-11-28T08:23:55.184Z",
+  "savedAt": "2026-11-28T08:25:43.860Z",
   "groups": [
     {
       "id": "ff180aa2-134f-4df1-af1e-9bbaec9e69b3",
@@ -26,6 +26,16 @@
       "status": "todo",
       "type": "User Story",
       "priority": "Medium",
+      "owner": "Student"
+    },
+    {
+      "id": "ee132dc4-9c71-4a9b-a21d-02ead0ee0a15",
+      "title": "As a Student, I want to receive a warning when adding an 8:00 AM class, so that I do not a",
+      "description": "Acceptance Criteria:\n- Pass/Fail 1: Adding any course section starting at 8:00 AM triggers a visible warning banner before confirming.\n- Pass/Fail 2: Courses starting at 8:30 AM or later do not trigger the early-morning warning.\n- Pass/Fail 3: The student can dismiss the warning to keep the class or click \"Remove\" to drop it.",
+      "groupId": "cf3d7b94-2d2a-4e30-9372-26090b35ca0f",
+      "status": "todo",
+      "type": "User Story",
+      "priority": "Low",
       "owner": "Student"
     }
   ],
