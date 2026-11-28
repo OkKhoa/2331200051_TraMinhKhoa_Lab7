@@ -1,5 +1,5 @@
 {
-  "savedAt": "2026-11-28T08:14:16.165Z",
+  "savedAt": "2026-11-28T08:14:46.841Z",
   "groups": [
     {
       "id": "ff180aa2-134f-4df1-af1e-9bbaec9e69b3",
@@ -21,7 +21,7 @@
   "analysis": {
     "ambiguity1": "Allergy Filtering Scope (Student with Nut Allergy): It is unclear whether checking \"No Peanuts\" strictly hides items with peanuts as a direct ingredient or also excludes items with cross-contamination warnings (\"may contain traces\"), whether other major allergens (dairy, gluten, tree nuts) must be supported, and whether the filter saves permanently to the user's profile.",
     "ambiguity2": "Queue Reduction & Pickup Workflow (Cafeteria Manager): \"Reduce the queue\" has no measurable target, and it is unclear how mobile orders are handed off—without a dedicated express pickup counter or locker system, mobile users could still end up stuck in the same 20-minute physical line.",
-    "conflictSolution": "",
+    "conflictSolution": "Conflict: The Marketing Department wants to blast discount push notifications at 11:30 AM (right at the start of the lunch rush) to drive traffic, which directly contradicts the Cafeteria Manager's goal of reducing the chaotic 20-minute lunch queue and risks overwhelming the kitchen.\nResolution: Restrict promotional push notifications to off-peak hours (such as a 10:30 AM \"early-bird pre-order\" discount or a 1:30 PM late-lunch deal) to spread out demand, and automatically pause notifications whenever active kitchen orders exceed a set capacity threshold.",
     "nfr1": "",
     "nfr2": "",
     "nfr3": ""
