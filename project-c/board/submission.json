@@ -1,5 +1,5 @@
 {
-  "savedAt": "2026-11-28T08:13:19.929Z",
+  "savedAt": "2026-11-28T08:14:16.165Z",
   "groups": [
     {
       "id": "ff180aa2-134f-4df1-af1e-9bbaec9e69b3",
@@ -20,7 +20,7 @@
   "tickets": [],
   "analysis": {
     "ambiguity1": "Allergy Filtering Scope (Student with Nut Allergy): It is unclear whether checking \"No Peanuts\" strictly hides items with peanuts as a direct ingredient or also excludes items with cross-contamination warnings (\"may contain traces\"), whether other major allergens (dairy, gluten, tree nuts) must be supported, and whether the filter saves permanently to the user's profile.",
-    "ambiguity2": "",
+    "ambiguity2": "Queue Reduction & Pickup Workflow (Cafeteria Manager): \"Reduce the queue\" has no measurable target, and it is unclear how mobile orders are handed off—without a dedicated express pickup counter or locker system, mobile users could still end up stuck in the same 20-minute physical line.",
     "conflictSolution": "",
     "nfr1": "",
     "nfr2": "",
