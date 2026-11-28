@@ -1,5 +1,5 @@
 {
-  "savedAt": "2026-11-28T08:03:05.891Z",
+  "savedAt": "2026-11-28T08:23:55.184Z",
   "groups": [
     {
       "id": "ff180aa2-134f-4df1-af1e-9bbaec9e69b3",
@@ -17,13 +17,24 @@
       "color": "#d97706"
     }
   ],
-  "tickets": [],
+  "tickets": [
+    {
+      "id": "13358615-87c4-4449-b6f5-416f4171e911",
+      "title": "As a Student, I want to drag and drop courses onto an interactive calendar, so that I can",
+      "description": "Acceptance Criteria:\n- Pass/Fail 1: Dragging a course from the catalog onto the calendar snaps it to its scheduled days and time slots.\n- Pass/Fail 2: If two selected courses overlap in time, the system highlights the conflict in red and blocks saving.\n- Pass/Fail 3: Removing a course from the calendar immediately frees that time slot and updates the total credit count.",
+      "groupId": "cf3d7b94-2d2a-4e30-9372-26090b35ca0f",
+      "status": "todo",
+      "type": "User Story",
+      "priority": "Medium",
+      "owner": "Student"
+    }
+  ],
   "analysis": {
-    "ambiguity1": "UI Design & Early Class Warning (Focus Group): Calling the catalog \"ugly\" is subjective with no clear design goals, and it is unclear whether the warning applies strictly to 8:00 AM classes, any class before 8:00 AM, or if students can customize their preferred start time.",
-    "ambiguity2": "Prerequisite Blocking & Overrides (Head of Advising): It is unclear how the system \"stops\" students from asking (e.g., hiding the course, disabling enrollment, or showing a popup) and what qualifies as \"special permission\" or which advisor roles have override access.",
-    "conflictSolution": "Conflict: The Registrar wants the system to block students from adding full classes using live database data, while the Head of Advising wants students to plan 4 years ahead—when future class availability and seat counts do not exist yet.\nResolution: Separate the system into two modes: enforce live seat-availability blocking only for the current/upcoming registration term, while allowing unrestricted Long-Term Planning Mode (using historical term offerings) for future semesters, automatically validating seats once registration opens for each term.",
-    "nfr1": "Security & Auditability: Strictly enforce access controls so no student can view another student's schedule, and automatically log every manual prerequisite override made by an advisor for audit purposes.",
-    "nfr2": "Performance & Data Synchronization: Synchronize with the Registrar's live course database in real time (under 2 seconds) to validate open class seats and prerequisite eligibility without lag during peak registration.",
-    "nfr3": "Usability: Replace the static catalog with an intuitive drag-and-drop calendar interface, and display an immediate visual warning whenever a student selects an 8:00 AM class.   \nimage_212568.png\n+ 1"
+    "ambiguity1": "Allergy Filtering Scope (Student with Nut Allergy): It is unclear whether checking \"No Peanuts\" strictly hides items with peanuts as a direct ingredient or also excludes items with cross-contamination warnings (\"may contain traces\"), whether other major allergens (dairy, gluten, tree nuts) must be supported, and whether the filter saves permanently to the user's profile.",
+    "ambiguity2": "Queue Reduction & Pickup Workflow (Cafeteria Manager): \"Reduce the queue\" has no measurable target, and it is unclear how mobile orders are handed off—without a dedicated express pickup counter or locker system, mobile users could still end up stuck in the same 20-minute physical line.",
+    "conflictSolution": "Conflict: The Marketing Department wants to blast discount push notifications at 11:30 AM (right at the start of the lunch rush) to drive traffic, which directly contradicts the Cafeteria Manager's goal of reducing the chaotic 20-minute lunch queue and risks overwhelming the kitchen.\nResolution: Restrict promotional push notifications to off-peak hours (such as a 10:30 AM \"early-bird pre-order\" discount or a 1:30 PM late-lunch deal) to spread out demand, and automatically pause notifications whenever active kitchen orders exceed a set capacity threshold.",
+    "nfr1": "Reliability & Offline Resilience: The Kitchen Display System (KDS) must continue operating without crashing for at least 10 minutes during cafeteria basement Wi-Fi outages, queuing local order updates and automatically syncing with the server once connection is restored.",
+    "nfr2": "Performance & Real-Time Synchronization: Item availability changes (such as a chef marking an item \"Sold Out\") and incoming student orders must propagate between the KDS and student mobile apps within 3 seconds under active network connectivity.",
+    "nfr3": "Usability & Safety: Provide persistent, one-tap allergen filters (e.g., \"No Peanuts\") that completely remove restricted items from the menu view—and exclude them from promotional notifications—to prevent accidental ordering and user anxiety."
   }
 }
