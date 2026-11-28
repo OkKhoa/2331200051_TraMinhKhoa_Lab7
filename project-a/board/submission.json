@@ -1,5 +1,5 @@
 {
-  "savedAt": "2026-11-28T07:59:37.565Z",
+  "savedAt": "2026-11-28T08:01:30.567Z",
   "groups": [
     {
       "id": "ff180aa2-134f-4df1-af1e-9bbaec9e69b3",
@@ -21,7 +21,7 @@
   "analysis": {
     "ambiguity1": "UI Design & Early Class Warning (Focus Group): Calling the catalog \"ugly\" is subjective with no clear design goals, and it is unclear whether the warning applies strictly to 8:00 AM classes, any class before 8:00 AM, or if students can customize their preferred start time.",
     "ambiguity2": "Prerequisite Blocking & Overrides (Head of Advising): It is unclear how the system \"stops\" students from asking (e.g., hiding the course, disabling enrollment, or showing a popup) and what qualifies as \"special permission\" or which advisor roles have override access.",
-    "conflictSolution": "The Student Union wants a 2% transaction fee, but the Legal Team forbids the app from processing payments (forcing cash/Venmo off-app), making it impossible to track sales or collect the fee.\nResolution: Drop the 2% transaction fee and instead fund clubs through local business ads on the app or optional $1 \"featured listing\" boosts paid via a separate campus club donation portal + Safe Exchange Zones (Campus Police): Requiring a campus lobby meetup before chatting ignores large items (like a couch) that cannot be carried inside, and blocks buyers from asking basic questions first.",
+    "conflictSolution": "Conflict: The Registrar wants the system to block students from adding full classes using live database data, while the Head of Advising wants students to plan 4 years ahead—when future class availability and seat counts do not exist yet.\nResolution: Separate the system into two modes: enforce live seat-availability blocking only for the current/upcoming registration term, while allowing unrestricted Long-Term Planning Mode (using historical term offerings) for future semesters, automatically validating seats once registration opens for each term.",
     "nfr1": "Security (Access Control & Safety): Restrict account registration exclusively to verified .edu email addresses to keep off-campus users out, and enforce Safe Exchange Zone selection before users can chat.",
     "nfr2": "Compliance (Legal & Financial): The system must not process, store, or handle any financial transactions or payment data, requiring all payments to occur off-app (via cash or Venmo).",
     "nfr3": "Usability & Performance: Minimize listing time by enabling mobile camera barcode scanning to auto-fill textbook details (ISBN/Title) within 3 seconds, and support real-time updates for live item auctions."
