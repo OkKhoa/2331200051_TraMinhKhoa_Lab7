@@ -1,5 +1,5 @@
 {
-  "savedAt": "2026-11-28T08:25:43.860Z",
+  "savedAt": "2026-11-28T08:26:42.043Z",
   "groups": [
     {
       "id": "ff180aa2-134f-4df1-af1e-9bbaec9e69b3",
@@ -36,6 +36,16 @@
       "status": "todo",
       "type": "User Story",
       "priority": "Low",
+      "owner": "Student"
+    },
+    {
+      "id": "58692d63-ad63-41b1-823d-0bf48f629227",
+      "title": "As a Student, I want prerequisite validation on active registration while planning 4 years",
+      "description": "Acceptance Criteria:\n- Pass/Fail 1: Adding Course B to the active registration term without Course A completed or scheduled in a prior term displays an error and blocks enrollment.\n- Pass/Fail 2: Placing Course A in Semester 1 allows Course B to be placed in Semester 2 of the 4-year roadmap without error.\n- Pass/Fail 3: Full classes in the live Registrar database are blocked from being added to the active registration term.",
+      "groupId": "cf3d7b94-2d2a-4e30-9372-26090b35ca0f",
+      "status": "todo",
+      "type": "User Story",
+      "priority": "High",
       "owner": "Student"
     }
   ],
