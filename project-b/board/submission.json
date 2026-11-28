@@ -1,0 +1,29 @@
+{
+  "savedAt": "2026-11-28T08:04:38.157Z",
+  "groups": [
+    {
+      "id": "ff180aa2-134f-4df1-af1e-9bbaec9e69b3",
+      "name": "Blockers",
+      "color": "#2563eb"
+    },
+    {
+      "id": "cf3d7b94-2d2a-4e30-9372-26090b35ca0f",
+      "name": "Standard Work",
+      "color": "#059669"
+    },
+    {
+      "id": "3aac09ec-780d-479c-9bdf-30be75aee773",
+      "name": "Minors",
+      "color": "#d97706"
+    }
+  ],
+  "tickets": [],
+  "analysis": {
+    "ambiguity1": "Safe Exchange Zones (Campus Police): Requiring users to select an indoor campus zone (like the library lobby) before chatting is unclear for large items (such as couches or mini-fridges) that cannot be carried inside, and it forces a meetup location before buyers can even ask basic questions about the item.",
+    "ambiguity2": "",
+    "conflictSolution": "Conflict: The Registrar wants the system to block students from adding full classes using live database data, while the Head of Advising wants students to plan 4 years ahead—when future class availability and seat counts do not exist yet.\nResolution: Separate the system into two modes: enforce live seat-availability blocking only for the current/upcoming registration term, while allowing unrestricted Long-Term Planning Mode (using historical term offerings) for future semesters, automatically validating seats once registration opens for each term.",
+    "nfr1": "Security & Auditability: Strictly enforce access controls so no student can view another student's schedule, and automatically log every manual prerequisite override made by an advisor for audit purposes.",
+    "nfr2": "Performance & Data Synchronization: Synchronize with the Registrar's live course database in real time (under 2 seconds) to validate open class seats and prerequisite eligibility without lag during peak registration.",
+    "nfr3": "Usability: Replace the static catalog with an intuitive drag-and-drop calendar interface, and display an immediate visual warning whenever a student selects an 8:00 AM class.   \nimage_212568.png\n+ 1"
+  }
+}
