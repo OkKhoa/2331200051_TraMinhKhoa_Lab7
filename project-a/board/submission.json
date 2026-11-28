@@ -1,5 +1,5 @@
 {
-  "savedAt": "2026-11-28T08:27:35.183Z",
+  "savedAt": "2026-11-28T08:28:26.881Z",
   "groups": [
     {
       "id": "ff180aa2-134f-4df1-af1e-9bbaec9e69b3",
@@ -57,6 +57,16 @@
       "type": "User Story",
       "priority": "High",
       "owner": "Administrator"
+    },
+    {
+      "id": "76cad7da-5523-45e8-b950-3c94911206f7",
+      "title": "As an Administrator/Staff, I want all manual overrides logged and student schedules restri",
+      "description": "Acceptance Criteria:\n- Pass/Fail 1: Submitting any manual prerequisite override creates an immutable log entry with advisor ID, student ID, course code, and timestamp.\n- Pass/Fail 2: Attempting to view another student's schedule while logged in as a Student returns an Access Denied (403) error.",
+      "groupId": "cf3d7b94-2d2a-4e30-9372-26090b35ca0f",
+      "status": "todo",
+      "type": "User Story",
+      "priority": "High",
+      "owner": "Staff"
     }
   ],
   "analysis": {
