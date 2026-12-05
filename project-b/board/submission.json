@@ -1,5 +1,5 @@
 {
-  "savedAt": "2026-12-05T08:49:39.451Z",
+  "savedAt": "2026-12-05T08:51:10.479Z",
   "groups": [
     {
       "id": "ff180aa2-134f-4df1-af1e-9bbaec9e69b3",
@@ -37,6 +37,16 @@
       "type": "User Story",
       "priority": "High",
       "owner": "Staff"
+    },
+    {
+      "id": "7a77be54-fec9-4668-abfc-f78572d3e5f5",
+      "title": "amera Barcode Scanner for Textbook Listings",
+      "description": "As a Student seller, I want to scan a textbook's ISBN barcode using my phone camera, so that the app automatically fills in the ISBN and book title without manual typing.\n\nAcceptance Criteria:\n- Given a student is on the \"Create Listing\" screen on a mobile device, when they tap \"Scan Barcode\" and point the camera at a valid ISBN barcode, then the ISBN and Title fields auto-populate within 3 seconds.\n- Given a barcode is damaged or unrecognized by the database, when the scan fails, then an alert",
+      "groupId": "cf3d7b94-2d2a-4e30-9372-26090b35ca0f",
+      "status": "todo",
+      "type": "User Story",
+      "priority": "Medium",
+      "owner": "Student"
     }
   ],
   "analysis": {
