@@ -1,5 +1,5 @@
 {
-  "savedAt": "2026-12-05T08:46:53.670Z",
+  "savedAt": "2026-12-05T08:49:39.451Z",
   "groups": [
     {
       "id": "ff180aa2-134f-4df1-af1e-9bbaec9e69b3",
@@ -27,6 +27,16 @@
       "type": "User Story",
       "priority": "High",
       "owner": "Administrator"
+    },
+    {
+      "id": "0fc92f09-5ea7-46cb-bc9a-8aa2dbc6e9a6",
+      "title": "Mandatory Safe Exchange Zone Selection Before Messaging",
+      "description": "As a Campus Police Staff member, I want users to be required to select a designated Safe Exchange Zone (such as the library lobby) before chatting, so that all physical campus meetups occur in monitored, secure locations.\n\nAcceptance Criteria:\n- Given a buyer views an item listing, when they initiate a chat with the seller, then the chat input box remains disabled until a Safe Exchange Zone is selected from the approved dropdown list.\n- Given a user selects an approved Safe Exchange Zone (e.g.,",
+      "groupId": "cf3d7b94-2d2a-4e30-9372-26090b35ca0f",
+      "status": "todo",
+      "type": "User Story",
+      "priority": "High",
+      "owner": "Staff"
     }
   ],
   "analysis": {
