@@ -1,5 +1,5 @@
 {
-  "savedAt": "2026-12-05T08:57:11.419Z",
+  "savedAt": "2026-12-05T08:58:32.229Z",
   "groups": [
     {
       "id": "ff180aa2-134f-4df1-af1e-9bbaec9e69b3",
@@ -27,6 +27,16 @@
       "type": "User Story",
       "priority": "High",
       "owner": "Student"
+    },
+    {
+      "id": "7c5f7e02-d32d-4a81-b8cd-779cade3738c",
+      "title": "As a Staff member (Chef), I want to mark menu items as Sold Out with instant sync.",
+      "description": "Acceptance Criteria:\n- Pass/Fail 1: Toggling an item to Sold Out on the kitchen dashboard updates the student mobile menu immediately so no new orders for that item can be placed.\n- Pass/Fail 2: Attempting to add a Sold Out item to a student cart displays an Unavailable badge and disables the Add button.",
+      "groupId": "cf3d7b94-2d2a-4e30-9372-26090b35ca0f",
+      "status": "todo",
+      "type": "User Story",
+      "priority": "High",
+      "owner": "Staff"
     }
   ],
   "analysis": {
