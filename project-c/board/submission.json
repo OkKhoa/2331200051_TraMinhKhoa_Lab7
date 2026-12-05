@@ -1,5 +1,5 @@
 {
-  "savedAt": "2026-12-05T08:59:17.337Z",
+  "savedAt": "2026-12-05T08:59:51.891Z",
   "groups": [
     {
       "id": "ff180aa2-134f-4df1-af1e-9bbaec9e69b3",
@@ -47,6 +47,16 @@
       "type": "User Story",
       "priority": "High",
       "owner": "Student"
+    },
+    {
+      "id": "fdf22053-2206-466e-a600-9895a9420c16",
+      "title": "As a Staff member (IT/Kitchen), I want the kitchen display to operate offline for 10+ minu",
+      "description": "Acceptance Criteria:\n- Pass/Fail 1: Disconnecting Wi-Fi for 10 minutes keeps active kitchen orders visible and allows staff to mark orders complete locally without crashing.\n- Pass/Fail 2: Reconnecting to Wi-Fi automatically syncs all local order status updates and queued orders with the server within 10 seconds.",
+      "groupId": "cf3d7b94-2d2a-4e30-9372-26090b35ca0f",
+      "status": "todo",
+      "type": "User Story",
+      "priority": "High",
+      "owner": "Staff"
     }
   ],
   "analysis": {
