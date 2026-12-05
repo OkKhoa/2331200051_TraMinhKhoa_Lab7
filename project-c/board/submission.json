@@ -1,5 +1,5 @@
 {
-  "savedAt": "2026-12-05T08:59:51.891Z",
+  "savedAt": "2026-12-05T09:00:34.063Z",
   "groups": [
     {
       "id": "ff180aa2-134f-4df1-af1e-9bbaec9e69b3",
@@ -57,6 +57,16 @@
       "type": "User Story",
       "priority": "High",
       "owner": "Staff"
+    },
+    {
+      "id": "6c3f3807-df28-4451-b563-677f4dbc3a78",
+      "title": "As a Student, I want to receive scheduled 11:30 AM push notifications for daily meal disco",
+      "description": "Acceptance Criteria:\n- Pass/Fail 1: Triggering the scheduled 11:30 AM promotion job delivers a push notification containing the daily special discount to opted-in student devices.\n- Pass/Fail 2: Tapping the push notification opens the app directly to the discounted daily special item page.",
+      "groupId": "cf3d7b94-2d2a-4e30-9372-26090b35ca0f",
+      "status": "todo",
+      "type": "User Story",
+      "priority": "Medium",
+      "owner": "Student"
     }
   ],
   "analysis": {
