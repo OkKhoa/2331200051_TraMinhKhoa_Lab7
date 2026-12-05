@@ -1,5 +1,5 @@
 {
-  "savedAt": "2026-12-05T08:51:56.397Z",
+  "savedAt": "2026-12-05T08:53:25.304Z",
   "groups": [
     {
       "id": "ff180aa2-134f-4df1-af1e-9bbaec9e69b3",
@@ -56,6 +56,16 @@
       "status": "todo",
       "type": "User Story",
       "priority": "Medium",
+      "owner": "Student"
+    },
+    {
+      "id": "d2e4ffe9-7745-4ebd-a896-257b19fd981e",
+      "title": "Peer-to-Peer Off-Platform Payment Coordination",
+      "description": "As a Student buyer or seller, I want to coordinate direct payment methods (such as Venmo or cash) without processing money inside the app, so that transactions comply with university legal rules that prohibit the app from acting as a bank.\n\nAcceptance Criteria:\n- Given a listing is created or viewed, when payment options are displayed, then only off-platform methods (\"Cash at Meetup\" or \"Venmo\") can be selected, with no credit card or bank account fields stored in the app.\n- Given a buyer and se",
+      "groupId": "cf3d7b94-2d2a-4e30-9372-26090b35ca0f",
+      "status": "todo",
+      "type": "User Story",
+      "priority": "High",
       "owner": "Student"
     }
   ],
