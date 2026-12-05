@@ -1,5 +1,5 @@
 {
-  "savedAt": "2026-12-05T08:58:32.229Z",
+  "savedAt": "2026-12-05T08:59:17.337Z",
   "groups": [
     {
       "id": "ff180aa2-134f-4df1-af1e-9bbaec9e69b3",
@@ -37,6 +37,16 @@
       "type": "User Story",
       "priority": "High",
       "owner": "Staff"
+    },
+    {
+      "id": "56ea8d44-4110-4d0b-9382-ea1c0dbcdfec",
+      "title": "As a Student with allergies, I want to filter out menu items containing specific allergens",
+      "description": "Acceptance Criteria:\n- Pass/Fail 1: Checking the 'No Peanuts' filter completely hides all peanut-containing items (such as peanut butter cookies) from the visible menu.\n- Pass/Fail 2: Clearing the allergen filter restores the full menu list including previously hidden items.",
+      "groupId": "cf3d7b94-2d2a-4e30-9372-26090b35ca0f",
+      "status": "todo",
+      "type": "User Story",
+      "priority": "High",
+      "owner": "Student"
     }
   ],
   "analysis": {
